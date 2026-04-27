@@ -1,0 +1,222 @@
+[
+  {
+    "event_id": "evt_001",
+    "title": "Adani SEBI verdict",
+    "description": "The Securities and Exchange Board of India is expected to deliver its verdict in the Adani Group disclosure case after multiple delays.",
+    "event_date": "2026-05-15",
+    "category": "legal",
+    "source_title": "SEBI sets May 15 date for Adani disclosure verdict",
+    "source_url": "https://example.com/news/sebi-adani-verdict-date",
+    "saved_at": "2026-04-18",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_002",
+    "title": "Adani appeals tribunal hearing",
+    "description": "Securities Appellate Tribunal hearing on related Adani matters scheduled following the SEBI verdict.",
+    "event_date": "2026-07-03",
+    "category": "legal",
+    "source_title": "SAT lists Adani appeals for July 3 hearing",
+    "source_url": "https://example.com/news/sat-adani-hearing-july",
+    "saved_at": "2026-04-18",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_003",
+    "title": "Google I/O 2026 keynote",
+    "description": "Google's annual developer conference. Expected announcements around Gemini, Android 17, and on-device AI.",
+    "event_date": "2026-05-12",
+    "category": "tech",
+    "source_title": "Google confirms I/O 2026 dates and livestream",
+    "source_url": "https://example.com/news/google-io-2026",
+    "saved_at": "2026-03-30",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_004",
+    "title": "Apple WWDC 2026 keynote",
+    "description": "Apple's Worldwide Developers Conference opening keynote. Reports point to a major Siri overhaul and visionOS updates.",
+    "event_date": "2026-06-08",
+    "category": "tech",
+    "source_title": "Apple announces WWDC 2026 for week of June 8",
+    "source_url": "https://example.com/news/apple-wwdc-2026",
+    "saved_at": "2026-04-02",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_005",
+    "title": "OpenAI Spring DevDay",
+    "description": "OpenAI developer event widely expected to debut a next-generation model and updated agent tooling.",
+    "event_date": "2026-05-14",
+    "category": "ai",
+    "source_title": "OpenAI teases May 14 developer event in San Francisco",
+    "source_url": "https://example.com/news/openai-devday-spring-2026",
+    "saved_at": "2026-04-10",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_006",
+    "title": "Anthropic Claude 5 launch",
+    "description": "Anthropic is reportedly planning to launch its next flagship Claude model in late summer with a focus on long-horizon agents.",
+    "event_date": "2026-08-26",
+    "category": "ai",
+    "source_title": "Anthropic targets late August for Claude 5 release",
+    "source_url": "https://example.com/news/anthropic-claude-5",
+    "saved_at": "2026-04-15",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_007",
+    "title": "NVIDIA Q1 FY27 earnings call",
+    "description": "NVIDIA reports first-quarter results. Investors will watch data center revenue and Blackwell shipment commentary.",
+    "event_date": "2026-05-28",
+    "category": "markets",
+    "source_title": "NVIDIA schedules Q1 earnings call for May 28",
+    "source_url": "https://example.com/news/nvda-q1-fy27-earnings",
+    "saved_at": "2026-04-22",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_008",
+    "title": "Apple Q3 FY26 earnings call",
+    "description": "Apple reports fiscal Q3 results. Focus on iPhone unit growth in India and Services margin trends.",
+    "event_date": "2026-07-30",
+    "category": "markets",
+    "source_title": "Apple sets Q3 FY26 results for July 30 after market close",
+    "source_url": "https://example.com/news/aapl-q3-fy26-earnings",
+    "saved_at": "2026-04-12",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_009",
+    "title": "Tesla Q2 2026 earnings call",
+    "description": "Tesla reports second-quarter results. Robotaxi rollout pace and energy storage deployments are key topics.",
+    "event_date": "2026-07-22",
+    "category": "markets",
+    "source_title": "Tesla announces July 22 date for Q2 earnings",
+    "source_url": "https://example.com/news/tsla-q2-2026-earnings",
+    "saved_at": "2026-04-19",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_010",
+    "title": "Federal Reserve FOMC June meeting",
+    "description": "FOMC interest rate decision. Markets are split between a hold and a 25bp cut.",
+    "event_date": "2026-06-17",
+    "category": "markets",
+    "source_title": "Fed June FOMC meeting on tap as inflation data lands mixed",
+    "source_url": "https://example.com/news/fomc-june-2026",
+    "saved_at": "2026-04-20",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_011",
+    "title": "FIFA World Cup 2026 opening match",
+    "description": "Opening match of the FIFA World Cup co-hosted by USA, Canada, and Mexico, kicking off at Estadio Azteca.",
+    "event_date": "2026-06-11",
+    "category": "sports",
+    "source_title": "FIFA confirms June 11 kickoff for 2026 World Cup at Azteca",
+    "source_url": "https://example.com/news/fifa-wc2026-opener",
+    "saved_at": "2026-03-15",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_012",
+    "title": "Wimbledon 2026 men's final",
+    "description": "Men's singles final at the All England Club. Defending champion expected to face top-seeded challenger.",
+    "event_date": "2026-07-12",
+    "category": "sports",
+    "source_title": "Wimbledon 2026 schedule released",
+    "source_url": "https://example.com/news/wimbledon-2026-schedule",
+    "saved_at": "2026-04-05",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_013",
+    "title": "NBA Finals 2026 Game 1",
+    "description": "Opening game of the NBA Finals. Venue depends on conference winners.",
+    "event_date": "2026-06-04",
+    "category": "sports",
+    "source_title": "NBA confirms June 4 start for 2026 Finals",
+    "source_url": "https://example.com/news/nba-finals-2026-schedule",
+    "saved_at": "2026-04-01",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_014",
+    "title": "Mission: Impossible 8 theatrical release",
+    "description": "The eighth Mission: Impossible film opens worldwide after a previous delay from 2025.",
+    "event_date": "2026-05-22",
+    "category": "movies",
+    "source_title": "Paramount locks May 22 release for Mission: Impossible 8",
+    "source_url": "https://example.com/news/mi8-release-date",
+    "saved_at": "2026-02-20",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_015",
+    "title": "Avatar: Fire and Ash release",
+    "description": "Third installment of the Avatar franchise hits theaters in December.",
+    "event_date": "2026-12-18",
+    "category": "movies",
+    "source_title": "Disney sets December 18 for Avatar: Fire and Ash",
+    "source_url": "https://example.com/news/avatar-3-release",
+    "saved_at": "2026-04-08",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_016",
+    "title": "Samsung Galaxy Unpacked Fall 2026",
+    "description": "Samsung's fall hardware event, expected to introduce the Galaxy Z Fold 8 and Z Flip 8.",
+    "event_date": "2026-08-05",
+    "category": "tech",
+    "source_title": "Samsung teases August 5 Unpacked event",
+    "source_url": "https://example.com/news/samsung-unpacked-fall-2026",
+    "saved_at": "2026-04-21",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_017",
+    "title": "NeurIPS 2026 main conference",
+    "description": "Annual machine learning research conference, this year held in San Diego.",
+    "event_date": "2026-12-07",
+    "category": "ai",
+    "source_title": "NeurIPS 2026 dates and venue announced",
+    "source_url": "https://example.com/news/neurips-2026-dates",
+    "saved_at": "2026-03-28",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_018",
+    "title": "NFL 2026 season opener",
+    "description": "Opening night of the NFL regular season, traditionally featuring the prior Super Bowl champion.",
+    "event_date": "2026-09-10",
+    "category": "sports",
+    "source_title": "NFL announces Thursday September 10 kickoff",
+    "source_url": "https://example.com/news/nfl-2026-opener",
+    "saved_at": "2026-04-14",
+    "status": "on_track"
+  },
+  {
+    "event_id": "evt_019",
+    "title": "Dune: Part Three release",
+    "description": "Denis Villeneuve's third Dune film, adapting Dune Messiah, hits theaters in late 2026.",
+    "event_date": "2026-12-18",
+    "category": "movies",
+    "source_title": "Warner Bros. dates Dune: Part Three for December 18",
+    "source_url": "https://example.com/news/dune-3-release",
+    "saved_at": "2026-04-04",
+    "status": "postponed"
+  },
+  {
+    "event_id": "evt_020",
+    "title": "Reliance Industries AGM 2026",
+    "description": "Reliance's annual general meeting, typically used to announce major strategic initiatives across telecom, retail, and new energy.",
+    "event_date": "2026-08-29",
+    "category": "markets",
+    "source_title": "Reliance schedules AGM 2026 for August 29",
+    "source_url": "https://example.com/news/reliance-agm-2026",
+    "saved_at": "2026-04-23",
+    "status": "on_track"
+  }
+]
